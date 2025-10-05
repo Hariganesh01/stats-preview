@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Stats preview card component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: hsl(233, 47%, 7%);
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 800px;
+    }
+
+    .container {
+      width: 70%;
+
+    }
+
+    .card {
+      display: flex;
+      background-color: hsl(244, 37%, 16%);
+      border-radius: 5px;
+    }
+
+    .content {
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .content h1 {
+      font-size: 30px;
+      font-weight: 700;
+      line-height: 1.4;
+      margin-bottom: 30px;
+    }
+
+
+    .content h1 span {
+      color: hsl(277, 64%, 61%);
+    }
+
+    .content p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: hsla(0, 0%, 100%, 0.75);
+      margin-bottom: 50px;
+    }
+
+    .stats {
+      display: flex;
+      justify-content: space-between;
+
+    }
+
+    .stat h2 {
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .stat p {
+      font-size: 10px;
+      color: hsla(0, 0%, 100%, 0.75);
+      letter-spacing: 1px;
+    }
+
+    .card-image img {
+      border-radius: 5px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="content">
+        <h1>Get <span>insights</span> that help your business grow.</h1>
+        <p>
+          Discover the benefits of data analytics and make better decisions regarding
+          revenue, customer experience, and overall efficiency.
+        </p>
+
+        <div class="stats">
+          <div class="stat">
+            <h2>10k+</h2>
+            <p>COMPANIES</p>
+          </div>
+          <div class="stat">
+            <h2>314</h2>
+            <p>TEMPLATES</p>
+          </div>
+          <div class="stat">
+            <h2>12M+</h2>
+            <p>QUERIES</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-image"><img src="images/image-header-desktop.jpg"></div>
+    </div>
+  </div>
+</body>
+
+</html>
